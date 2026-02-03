@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration System</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        #main-title {
+            color: white;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body style="background-color:#f4f6f9;"> <!-- Inline CSS -->
+
+<!-- Navigation Bar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">StudentPortal</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#register">Register</a></li>
+                <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+
+                <!-- Dropdown -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        More
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="./fsdexpt2about.html" target="_blank">About</a></li>
+                        <li><a class="dropdown-item" href="./fsdexpt2contact.html" target="_blank">Contact</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Header Section -->
+<header class="hero-section text-white">
+    <h1 id="main-title">Student Registration System</h1>
+    <p class="text-center">Register, enroll in courses, and manage your academic profile easily.</p>
+</header>
+
+<!-- Image -->
+<!--<div class="container text-center my-4">
+    <img src="https://via.placeholder.com/800x300" class="img-fluid rounded" alt="Student Banner">
+</div>-->
+
+<!-- Registration Form -->
+<section id="register" class="container my-5">
+    <h2 class="section-title">Student Registration Form</h2>
+
+    <form class="row g-3">
+        <div class="col-md-6">
+            <label class="form-label">Full Name</label>
+            <input type="text" class="form-control" placeholder="Enter name">
+        </div>
+
+        <div class="col-md-6">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control" placeholder="Enter email">
+        </div>
+
+        <div class="col-md-6">
+            <label class="form-label">Password</label>
+            <input type="password" class="form-control">
+        </div>
+
+        <div class="col-md-6">
+            <label class="form-label">Gender</label>
+            <select class="form-select">
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+        </div>
+
+        <div class="col-12">
+            <label class="form-label">Address</label>
+            <textarea class="form-control" rows="3"></textarea>
+        </div>
+
+        <div class="col-12 text-center">  <!--text-center here is used to center the 'Submit' button-->
+            <button class="btn btn-primary btn-success" style="justify-content: center; ">Submit</button>
+        </div>
+    </form>
+</section>
+
+<!-- Courses Table -->
+<section id="courses" class="container my-5">
+    <h2 class="section-title">Available Courses</h2>
+
+    <table class="table table-bordered table-striped">
+        <thead class="table-dark">
+            <tr>
+                <th>Course ID</th>
+                <th>Course Name</th>
+                <th>Duration</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>C101</td>
+                <td>Web Development</td>
+                <td>3 Months</td>
+            </tr>
+            <tr>
+                <td>C102</td>
+                <td>Data Science</td>
+                <td>6 Months</td>
+            </tr>
+            <tr>
+                <td>C112</td>
+                <td>Artificial Intelligence & Machine Learning</td>
+                <td>8 Months</td>
+            </tr>
+            <tr>
+                <td>C106</td>
+                <td>Data Structures and Algorithms</td>
+                <td>6 Months</td>
+            </tr>
+            <tr>
+                <td>C102</td>
+                <td>Data Science</td>
+                <td>6 Months</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<!-- Lists -->
+<section class="container my-5">
+    <h2 class="section-title text-center">Why Choose Us?</h2>
+
+    <ul class="benefits list-unstyled d-flex flex-wrap justify-content-center" style="gap: 100px; margin-bottom: 100px;">
+    <li>Industry-relevant curriculum</li>
+    <li>Expert instructors</li>
+    <li>Flexible learning</li>
+    </ul>
+
+    <h2 class="section-title text-center">How to get started?</h2>
+    <ol class="list-unstyled d-flex flex-wrap justify-content-center" style="gap: 100px;">
+        <li>Step 1: Register</li>
+        <li>Step 2: Enroll</li>
+        <li>Step 3: Start Learning!</li>
+    </ol>
+</section>
+
+<!-- Footer -->
+<footer class="text-center p-3 bg-dark text-white">
+    <p>&copy; 2026 StudentPortal | 
+        <a href="https://www.google.com" target="_blank" class="text-info">Visit Google</a>
+    </p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

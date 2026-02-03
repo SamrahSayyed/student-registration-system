@@ -1,0 +1,54 @@
+/* Tag Selector */
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Class Selector */
+.section-title {
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.hero-section {
+  background-color: #ffd000;
+  color: white;
+}
+
+.btn-primary{
+  align-items: center;
+}
+
+/* ID Selector */
+#register {
+    background-color: #ffffff;
+    padding: 30px;
+    border: 2px solid #ccc;
+}
+
+/* Navigation Styling */
+.navbar-brand {
+    font-weight: bold;
+}
+
+/* Background Image */
+.hero-section {
+    background-image: url("https://www.shutterstock.com/image-photo/students-taking-exam-classroom-education-260nw-1289569291.jpg");
+    background-position: center;
+    background-size: cover;
+    padding: 60px;
+}
+
+/* Lists */
+.benefits li {
+    color: green;
+    margin-left: 20px;
+}
+
+/* Margins & Padding */
+table {
+    margin-top: 20px;
+}
+
+footer {
+    margin-top: 40px;
+}
