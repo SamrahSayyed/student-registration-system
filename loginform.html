@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<head>
+  <style>
+    form {
+  max-width: 300px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box; /* Ensures padding doesn't affect width */
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#username, #password {
+  margin: 10px;
+}
+  </style>
+</head>
+<body>
+  <form>
+    <div>
+    <label for="username">Username</label>
+    <input type="text" id="username"><br>
+    </div>
+
+    <div>
+    <label for="password">Password</label>
+    <input type="password" id="password"><br>
+    </div>
+    <input type="checkbox" value="pepperoni">
+  <label for="remember">Remember ME!</label><br>
+    <button type="submit" style="margin-bottom: 10px;">Submit</button><br>
+    <button type="reset">Reset</button>
+  </form>
+</body>
+</html>
